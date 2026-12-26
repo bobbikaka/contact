@@ -1,8 +1,9 @@
 BEGIN:VCARD
 VERSION:3.0
 N:;Vgigs;;;
-FN:Phương @ Vgigs
-TEL;TYPE=CELL:+10000000000
+FN:Phương
+ORG: Vgigs
+TEL;TYPE=CELL:+17148087120
 EMAIL;TYPE=HOME:vgigs.cp@gmail.com
 EMAIL;TYPE=WORK:chieuphuong@msn.com
 END:VCARD
